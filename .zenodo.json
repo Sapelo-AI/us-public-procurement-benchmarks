@@ -1,0 +1,32 @@
+{
+  "title": "2026 US Public Procurement and Bidding Competition Benchmark Dataset",
+  "upload_type": "dataset",
+  "description": "Empirical US federal, state, and local public procurement competition dataset measuring average bidder counts, low-to-second bid spreads, and award distributions across all 50 US states. Canonical live report: https://bidauthor.com/reports/2026-us-government-bidding-benchmark",
+  "creators": [
+    {
+      "name": "BidAuthor Research Team",
+      "affiliation": "BidAuthor (https://bidauthor.com)"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "public procurement",
+    "government contracting",
+    "bid tabulations",
+    "federal awards",
+    "SLED procurement",
+    "competition economics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://bidauthor.com/reports/2026-us-government-bidding-benchmark",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://bidauthor.com/research-data",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

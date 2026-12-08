@@ -1,0 +1,52 @@
+state_code,state_name,open_bids,open_due_30d,open_buyers,tabulated_bids,avg_bidders,median_spread_pct,single_bidder_pct,avg_low_vs_estimate_pct,awards_count,median_award_usd,total_awarded_usd,recompetes_count,recompetes_value_usd,report_url,market_url,as_of
+CA,California,3743,1996,1026,187,2.71,22.7,41.2,,0,,,0,,https://bidauthor.com/reports/states/california,https://bidauthor.com/bids/states/california,2026-12-07T16:45:15.080486+00:00
+OH,Ohio,3710,3348,306,74,5.07,53.4,0.0,,0,,,0,,https://bidauthor.com/reports/states/ohio,https://bidauthor.com/bids/states/ohio,2026-12-07T16:45:15.080486+00:00
+TX,Texas,3220,1632,937,3991,4.83,7.6,0.0,,0,,,0,,https://bidauthor.com/reports/states/texas,https://bidauthor.com/bids/states/texas,2026-12-07T16:45:15.080486+00:00
+NY,New York,2396,1412,682,20,5.2,12.5,0.0,,0,,,0,,https://bidauthor.com/reports/states/new-york,https://bidauthor.com/bids/states/new-york,2026-12-07T16:45:15.080486+00:00
+PA,Pennsylvania,2372,1787,373,1178,8.45,14.0,0.0,,0,,,0,,https://bidauthor.com/reports/states/pennsylvania,https://bidauthor.com/bids/states/pennsylvania,2026-12-07T16:45:15.080486+00:00
+VA,Virginia,2297,1452,370,171,7.67,14.9,0.0,,0,,,0,,https://bidauthor.com/reports/states/virginia,https://bidauthor.com/bids/states/virginia,2026-12-07T16:45:15.080486+00:00
+FL,Florida,2276,1328,715,61,4.59,11.5,0.0,,0,,,0,,https://bidauthor.com/reports/states/florida,https://bidauthor.com/bids/states/florida,2026-12-07T16:45:15.080486+00:00
+MA,Massachusetts,1831,727,432,10,6.6,28.9,0.0,,0,,,0,,https://bidauthor.com/reports/states/massachusetts,https://bidauthor.com/bids/states/massachusetts,2026-12-07T16:45:15.080486+00:00
+IL,Illinois,1270,663,455,1553,4.91,17.0,0.0,,0,,,0,,https://bidauthor.com/reports/states/illinois,https://bidauthor.com/bids/states/illinois,2026-12-07T16:45:15.080486+00:00
+MD,Maryland,1250,398,131,1,14.0,8.2,0.0,,0,,,0,,https://bidauthor.com/reports/states/maryland,https://bidauthor.com/bids/states/maryland,2026-12-07T16:45:15.080486+00:00
+NJ,New Jersey,1211,645,385,97,5.51,17.8,0.0,,0,,,0,,https://bidauthor.com/reports/states/new-jersey,https://bidauthor.com/bids/states/new-jersey,2026-12-07T16:45:15.080486+00:00
+GA,Georgia,1019,717,420,545,5.38,12.9,0.0,,0,,,0,,https://bidauthor.com/reports/states/georgia,https://bidauthor.com/bids/states/georgia,2026-12-07T16:45:15.080486+00:00
+WA,Washington,897,521,245,3105,2.54,6.0,4.0,,0,,,0,,https://bidauthor.com/reports/states/washington,https://bidauthor.com/bids/states/washington,2026-12-07T16:45:15.080486+00:00
+NC,North Carolina,843,523,295,72,4.74,6.0,2.8,,0,,,0,,https://bidauthor.com/reports/states/north-carolina,https://bidauthor.com/bids/states/north-carolina,2026-12-07T16:45:15.080486+00:00
+MO,Missouri,817,533,275,0,,,,,0,,,0,,https://bidauthor.com/reports/states/missouri,https://bidauthor.com/bids/states/missouri,2026-12-07T16:45:15.080486+00:00
+MI,Michigan,772,485,357,1,5.0,9.2,0.0,,0,,,0,,https://bidauthor.com/reports/states/michigan,https://bidauthor.com/bids/states/michigan,2026-12-07T16:45:15.080486+00:00
+MN,Minnesota,706,452,244,39,4.44,11.6,0.0,,0,,,0,,https://bidauthor.com/reports/states/minnesota,https://bidauthor.com/bids/states/minnesota,2026-12-07T16:45:15.080486+00:00
+SC,South Carolina,679,393,278,15,5.0,31.2,0.0,,0,,,0,,https://bidauthor.com/reports/states/south-carolina,https://bidauthor.com/bids/states/south-carolina,2026-12-07T16:45:15.080486+00:00
+UT,Utah,660,252,91,9,4.11,13.0,0.0,,0,,,0,,https://bidauthor.com/reports/states/utah,https://bidauthor.com/bids/states/utah,2026-12-07T16:45:15.080486+00:00
+KY,Kentucky,646,338,310,1,2.0,,0.0,,0,,,0,,https://bidauthor.com/reports/states/kentucky,https://bidauthor.com/bids/states/kentucky,2026-12-07T16:45:15.080486+00:00
+OK,Oklahoma,634,415,153,0,,,,,0,,,0,,https://bidauthor.com/reports/states/oklahoma,https://bidauthor.com/bids/states/oklahoma,2026-12-07T16:45:15.080486+00:00
+AZ,Arizona,622,345,213,10,3.9,8.3,0.0,,0,,,0,,https://bidauthor.com/reports/states/arizona,https://bidauthor.com/bids/states/arizona,2026-12-07T16:45:15.080486+00:00
+WI,Wisconsin,595,364,263,2,2.5,25.3,0.0,,0,,,0,,https://bidauthor.com/reports/states/wisconsin,https://bidauthor.com/bids/states/wisconsin,2026-12-07T16:45:15.080486+00:00
+IN,Indiana,519,348,233,28,13.04,16.0,0.0,,0,,,0,,https://bidauthor.com/reports/states/indiana,https://bidauthor.com/bids/states/indiana,2026-12-07T16:45:15.080486+00:00
+DC,District of Columbia,477,296,83,0,,,,,0,,,0,,https://bidauthor.com/reports/states/district-of-columbia,https://bidauthor.com/bids/states/district-of-columbia,2026-12-07T16:45:15.080486+00:00
+CO,Colorado,461,283,136,0,,,,,0,,,0,,https://bidauthor.com/reports/states/colorado,https://bidauthor.com/bids/states/colorado,2026-12-07T16:45:15.080486+00:00
+KS,Kansas,438,250,168,3,4.0,11.9,0.0,,0,,,0,,https://bidauthor.com/reports/states/kansas,https://bidauthor.com/bids/states/kansas,2026-12-07T16:45:15.080486+00:00
+LA,Louisiana,431,269,99,10,4.4,12.6,0.0,,0,,,0,,https://bidauthor.com/reports/states/louisiana,https://bidauthor.com/bids/states/louisiana,2026-12-07T16:45:15.080486+00:00
+CT,Connecticut,430,241,202,0,,,,,0,,,0,,https://bidauthor.com/reports/states/connecticut,https://bidauthor.com/bids/states/connecticut,2026-12-07T16:45:15.080486+00:00
+MS,Mississippi,408,251,143,19,5.26,6.0,0.0,,0,,,0,,https://bidauthor.com/reports/states/mississippi,https://bidauthor.com/bids/states/mississippi,2026-12-07T16:45:15.080486+00:00
+OR,Oregon,406,232,163,722,4.67,10.0,1.2,,0,,,0,,https://bidauthor.com/reports/states/oregon,https://bidauthor.com/bids/states/oregon,2026-12-07T16:45:15.080486+00:00
+NM,New Mexico,389,228,123,1,3.0,0.4,0.0,,0,,,0,,https://bidauthor.com/reports/states/new-mexico,https://bidauthor.com/bids/states/new-mexico,2026-12-07T16:45:15.080486+00:00
+AL,Alabama,386,204,107,0,,,,,0,,,0,,https://bidauthor.com/reports/states/alabama,https://bidauthor.com/bids/states/alabama,2026-12-07T16:45:15.080486+00:00
+TN,Tennessee,354,234,112,310,7.65,12.0,0.0,,0,,,0,,https://bidauthor.com/reports/states/tennessee,https://bidauthor.com/bids/states/tennessee,2026-12-07T16:45:15.080486+00:00
+IA,Iowa,336,232,151,0,,,,,0,,,0,,https://bidauthor.com/reports/states/iowa,https://bidauthor.com/bids/states/iowa,2026-12-07T16:45:15.080486+00:00
+NE,Nebraska,316,197,124,2,3.5,2.4,0.0,,0,,,0,,https://bidauthor.com/reports/states/nebraska,https://bidauthor.com/bids/states/nebraska,2026-12-07T16:45:15.080486+00:00
+MT,Montana,256,142,130,1,4.0,69.2,0.0,,0,,,0,,https://bidauthor.com/reports/states/montana,https://bidauthor.com/bids/states/montana,2026-12-07T16:45:15.080486+00:00
+HI,Hawaii,255,172,79,27,3.11,36.0,0.0,,0,,,0,,https://bidauthor.com/reports/states/hawaii,https://bidauthor.com/bids/states/hawaii,2026-12-07T16:45:15.080486+00:00
+AK,Alaska,232,86,49,1,3.0,21.1,0.0,,0,,,0,,https://bidauthor.com/reports/states/alaska,https://bidauthor.com/bids/states/alaska,2026-12-07T16:45:15.080486+00:00
+RI,Rhode Island,220,111,42,0,,,,,0,,,0,,https://bidauthor.com/reports/states/rhode-island,https://bidauthor.com/bids/states/rhode-island,2026-12-07T16:45:15.080486+00:00
+ND,North Dakota,207,129,85,49,17.39,19.0,0.0,,0,,,0,,https://bidauthor.com/reports/states/north-dakota,https://bidauthor.com/bids/states/north-dakota,2026-12-07T16:45:15.080486+00:00
+NV,Nevada,200,120,76,868,7.2,11.2,0.0,,0,,,0,,https://bidauthor.com/reports/states/nevada,https://bidauthor.com/bids/states/nevada,2026-12-07T16:45:15.080486+00:00
+ME,Maine,189,109,60,1,7.0,10.7,0.0,,0,,,0,,https://bidauthor.com/reports/states/maine,https://bidauthor.com/bids/states/maine,2026-12-07T16:45:15.080486+00:00
+NH,New Hampshire,187,113,80,0,,,,,0,,,0,,https://bidauthor.com/reports/states/new-hampshire,https://bidauthor.com/bids/states/new-hampshire,2026-12-07T16:45:15.080486+00:00
+AR,Arkansas,166,114,89,51,3.96,20.8,0.0,,0,,,0,,https://bidauthor.com/reports/states/arkansas,https://bidauthor.com/bids/states/arkansas,2026-12-07T16:45:15.080486+00:00
+WY,Wyoming,159,85,53,2,3.5,24.6,0.0,,0,,,0,,https://bidauthor.com/reports/states/wyoming,https://bidauthor.com/bids/states/wyoming,2026-12-07T16:45:15.080486+00:00
+WV,West Virginia,157,106,55,4,3.0,4.6,0.0,,0,,,0,,https://bidauthor.com/reports/states/west-virginia,https://bidauthor.com/bids/states/west-virginia,2026-12-07T16:45:15.080486+00:00
+SD,South Dakota,154,101,53,426,16.46,9.8,0.0,,0,,,0,,https://bidauthor.com/reports/states/south-dakota,https://bidauthor.com/bids/states/south-dakota,2026-12-07T16:45:15.080486+00:00
+ID,Idaho,128,99,50,81,4.74,9.3,0.0,,0,,,0,,https://bidauthor.com/reports/states/idaho,https://bidauthor.com/bids/states/idaho,2026-12-07T16:45:15.080486+00:00
+VT,Vermont,117,64,63,0,,,,,0,,,0,,https://bidauthor.com/reports/states/vermont,https://bidauthor.com/bids/states/vermont,2026-12-07T16:45:15.080486+00:00
+DE,Delaware,67,41,16,0,,,,,0,,,0,,https://bidauthor.com/reports/states/delaware,https://bidauthor.com/bids/states/delaware,2026-12-07T16:45:15.080486+00:00
