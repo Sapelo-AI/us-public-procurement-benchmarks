@@ -1,31 +1,44 @@
 {
-  "title": "2026 US Public Procurement and Bidding Competition Benchmark Dataset",
+  "title": "U.S. Public Procurement Benchmark Datasets (2026-12-09 Snapshot)",
   "upload_type": "dataset",
-  "description": "Empirical US federal, state, and local public procurement competition dataset measuring average bidder counts, low-to-second bid spreads, and award distributions across all 50 US states. Canonical live report: https://bidauthor.com/reports/2026-us-government-bidding-benchmark",
+  "description": "Open CC BY 4.0 aggregated summary datasets measuring U.S. federal, state, county, municipal, and education public procurement activity, state transparency and bidding competition rankings across all 50 states plus the District of Columbia (51 jurisdictions), and small business set-aside participation. Published by BidAuthor (https://bidauthor.com/research-data).",
   "creators": [
     {
-      "name": "BidAuthor Research Team",
+      "name": "BidAuthor Research",
       "affiliation": "BidAuthor (https://bidauthor.com)"
     }
   ],
   "license": "cc-by-4.0",
+  "version": "2026.12.09",
   "keywords": [
     "public procurement",
     "government contracting",
     "bid tabulations",
+    "small business set-asides",
+    "state procurement rankings",
     "federal awards",
     "SLED procurement",
-    "competition economics"
+    "open data"
   ],
   "related_identifiers": [
     {
-      "identifier": "https://bidauthor.com/reports/2026-us-government-bidding-benchmark",
+      "identifier": "https://bidauthor.com/research-data",
       "relation": "isSupplementTo",
       "scheme": "url"
     },
     {
-      "identifier": "https://bidauthor.com/research-data",
-      "relation": "isDerivedFrom",
+      "identifier": "https://bidauthor.com/reports/state-procurement-rankings",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://bidauthor.com/reports/government-contracting-statistics",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://bidauthor.com/reports/small-business-govcon-statistics",
+      "relation": "isSupplementTo",
       "scheme": "url"
     }
   ]

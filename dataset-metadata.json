@@ -1,9 +1,9 @@
 {
-  "title": "2026 US Public Procurement & Bidding Competition Benchmarks",
+  "title": "U.S. Public Procurement Benchmark Datasets",
   "id": "bidauthor/us-public-procurement-bidding-benchmarks-2026",
   "licenses": [
     {
-      "name": "CC-BY-SA-4.0"
+      "name": "CC-BY-4.0"
     }
   ],
   "keywords": [
@@ -12,8 +12,9 @@
     "public procurement",
     "govcon",
     "federal contracts",
+    "small business",
     "bidding"
   ],
-  "subtitle": "Empirical US federal and state bid tabulation spreads, bidder counts, and competition benchmarks by BidAuthor (bidauthor.com)",
-  "description": "Open CC BY 4.0 benchmark dataset of US government bidding competition across all 50 states from the BidAuthor Public Procurement Index (https://bidauthor.com/reports/2026-us-government-bidding-benchmark)."
+  "subtitle": "Open CC BY 4.0 U.S. federal, state, and local public procurement summary benchmark datasets by BidAuthor (bidauthor.com)",
+  "description": "Open CC BY 4.0 aggregated summary benchmark datasets covering U.S. state procurement rankings (50 states + DC), national government contracting statistics, and small business set-aside participation from BidAuthor (https://bidauthor.com/research-data)."
 }

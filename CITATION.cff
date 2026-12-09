@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "U.S. Public Procurement Benchmark Datasets"
+message: "If you use these datasets in research, journalism, or policy analysis, please cite them using the metadata below."
+type: dataset
+authors:
+  - name: "BidAuthor Research"
+    website: "https://bidauthor.com"
+version: "2026.12.09"
+date-released: "2026-12-09"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/Sapelo-AI/us-public-procurement-benchmarks"
+url: "https://bidauthor.com/research-data"
+abstract: "Open CC BY 4.0 aggregated summary datasets measuring U.S. federal, state, county, municipal, and education public procurement activity, state transparency rankings across all 50 states plus the District of Columbia (51 jurisdictions), bidding competition metrics, and small business set-aside participation."
+keywords:
+  - "public procurement"
+  - "government contracting"
+  - "bid tabulations"
+  - "small business set-asides"
+  - "state procurement rankings"
+  - "federal contracts"
+  - "SLED procurement"
+  - "open data"
+references:
+  - type: report
+    title: "U.S. State Public Procurement Transparency and Competition Rankings"
+    authors:
+      - name: "BidAuthor Research"
+    year: 2026
+    url: "https://bidauthor.com/reports/state-procurement-rankings"
+  - type: report
+    title: "U.S. Government Contracting Statistics"
+    authors:
+      - name: "BidAuthor Research"
+    year: 2026
+    url: "https://bidauthor.com/reports/government-contracting-statistics"
+  - type: report
+    title: "Small Business Government Contracting and Set-Aside Statistics"
+    authors:
+      - name: "BidAuthor Research"
+    year: 2026
+    url: "https://bidauthor.com/reports/small-business-govcon-statistics"

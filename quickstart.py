@@ -1,11 +1,18 @@
-"""Quickstart analysis for the 2026 US Public Procurement Benchmark Dataset."""
+"""Quickstart loader for the 2026-12-09 U.S. Public Procurement Benchmark Datasets."""
 import csv
 from pathlib import Path
 
-csv_path = Path(__file__).parent / "national_us_bidding_benchmarks_2026.csv"
-with csv_path.open(newline="", encoding="utf-8") as f:
-    rows = list(csv.DictReader(f))
+SNAPSHOT_DIR = Path(__file__).parent / "data" / "2026-12-09"
+TABLES = [
+    "us_state_procurement_rankings.csv",
+    "us_govcon_statistics.csv",
+    "us_small_business_set_aside_statistics.csv",
+]
 
-print(f"Loaded {len(rows)} rows from {csv_path.name}")
-for r in rows[:10]:
-    print(r)
+for filename in TABLES:
+    csv_path = SNAPSHOT_DIR / filename
+    with csv_path.open(newline="", encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    print(f"=== {filename} ({len(rows)} rows) ===")
+    for row in rows[:3]:
+        print(" ", row)

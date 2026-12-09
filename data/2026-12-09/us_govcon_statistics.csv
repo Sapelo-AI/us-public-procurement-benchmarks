@@ -1,0 +1,63 @@
+section,key,label,active_open_bids,share_pct,tracked_awards,award_volume_usd,secondary_metric,generated_at,source_url
+overview,total_active_open_bids,Total Active US Open Solicitations,56663,100.0,70000,1002070224015.62,Buyers: 13003,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/government-contracting-statistics
+overview,federal_open_bids,Federal Active Open Solicitations,18080,31.9,9658,67659304567.21,Median window days: 13.0,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/government-contracting-statistics
+overview,sled_open_bids,SLED Active Open Solicitations,38583,68.1,15342,934410919448.42,Median window days: 29.8,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/government-contracting-statistics
+top_state,CA,California,4050,7.1,,,Federal: 322 | SLED: 3728,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/california
+top_state,OH,Ohio,3669,6.5,,,Federal: 2740 | SLED: 929,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/ohio
+top_state,TX,Texas,3306,5.8,,,Federal: 157 | SLED: 3149,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/texas
+top_state,NY,New York,2489,4.4,,,Federal: 137 | SLED: 2352,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/new-york
+top_state,FL,Florida,2325,4.1,,,Federal: 156 | SLED: 2169,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/florida
+top_state,PA,Pennsylvania,2202,3.9,,,Federal: 1245 | SLED: 957,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/pennsylvania
+top_state,VA,Virginia,2092,3.7,,,Federal: 941 | SLED: 1151,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/virginia
+top_state,MA,Massachusetts,1904,3.4,,,Federal: 74 | SLED: 1830,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/massachusetts
+top_state,IL,Illinois,1338,2.4,,,Federal: 104 | SLED: 1234,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/illinois
+top_state,NJ,New Jersey,1207,2.1,,,Federal: 67 | SLED: 1140,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/new-jersey
+top_state,LA,Louisiana,1163,2.1,,,Federal: 78 | SLED: 1085,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/louisiana
+top_state,GA,Georgia,1082,1.9,,,Federal: 86 | SLED: 996,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/georgia
+top_state,WA,Washington,937,1.7,,,Federal: 100 | SLED: 837,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/washington
+top_state,NC,North Carolina,870,1.5,,,Federal: 98 | SLED: 772,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/north-carolina
+top_state,MO,Missouri,853,1.5,,,Federal: 52 | SLED: 801,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/missouri
+top_federal_agency,dod,Department of Defense,14842,21.5,1335,187661760.7,Set-aside open bids: 3184,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/agencies/federal/dod
+top_federal_agency,department-of-veterans-affairs,Department of Veterans Affairs,456,54.8,2003,18321863264.81,Set-aside open bids: 250,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/agencies/federal/department-of-veterans-affairs
+top_federal_agency,national-institutes-of-health,National Institutes of Health,378,0.0,0,0.0,Set-aside open bids: 0,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/agencies/federal/national-institutes-of-health
+top_federal_agency,national-science-foundation,National Science Foundation,274,97.8,0,0.0,Set-aside open bids: 268,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/agencies/federal/national-science-foundation
+top_federal_agency,department-of-homeland-security,Department of Homeland Security,251,44.2,47,62042016.98,Set-aside open bids: 111,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/agencies/federal/department-of-homeland-security
+top_federal_agency,department-of-energy,Department of Energy,173,25.4,11,48246493.71,Set-aside open bids: 44,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/agencies/federal/department-of-energy
+top_federal_agency,department-of-the-interior,Department of the Interior,171,59.1,106,221181917.03,Set-aside open bids: 101,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/agencies/federal/department-of-the-interior
+top_federal_agency,department-of-health-and-human-services,Department of Health and Human Services,148,29.7,41,67143564.43,Set-aside open bids: 44,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/agencies/federal/department-of-health-and-human-services
+top_federal_agency,nasa,National Aeronautics and Space Administration,145,25.5,45,6053768927.82,Set-aside open bids: 37,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/agencies/federal/nasa
+top_federal_agency,department-of-agriculture,Department of Agriculture,140,67.1,91,341683799.47,Set-aside open bids: 94,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/agencies/federal/department-of-agriculture
+top_federal_agency,department-of-justice,Department of Justice,135,58.5,81,72308442.35,Set-aside open bids: 79,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/agencies/federal/department-of-justice
+top_federal_agency,national-science-foundation,U.S. National Science Foundation,113,0.9,0,0.0,Set-aside open bids: 1,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/agencies/federal/national-science-foundation
+top_federal_agency,general-services-administration,General Services Administration,106,17.9,728,415784008.09,Set-aside open bids: 19,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/agencies/federal/general-services-administration
+top_federal_agency,department-of-transportation,Department of Transportation,85,28.2,23,15606753.94,Set-aside open bids: 24,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/agencies/federal/department-of-transportation
+top_federal_agency,department-of-commerce,Department of Commerce,68,38.2,21,7529012.44,Set-aside open bids: 26,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/agencies/federal/department-of-commerce
+top_naics,336413,Other Aircraft Parts and Auxiliary Equipment Manufacturing,546,1.0,,,Set-aside bids: 121,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/336413
+top_naics,332996,NAICS 332996,357,0.6,,,Set-aside bids: 208,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/332996
+top_naics,236220,Commercial and Institutional Building Construction,292,0.5,,,Set-aside bids: 153,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/236220
+top_naics,332510,NAICS 332510,287,0.5,,,Set-aside bids: 168,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/332510
+top_naics,541715,"Research and Development in Physical, Engineering, and Life Sciences",269,0.5,,,Set-aside bids: 20,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/541715
+top_naics,336412,Aerospace Product and Parts Manufacturing (NAICS 336412),252,0.4,,,Set-aside bids: 10,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/336412
+top_naics,339991,NAICS 339991,248,0.4,,,Set-aside bids: 127,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/339991
+top_naics,332911,NAICS 332911,244,0.4,,,Set-aside bids: 114,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/332911
+top_naics,332919,NAICS 332919,207,0.4,,,Set-aside bids: 38,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/332919
+top_naics,332999,NAICS 332999,205,0.4,,,Set-aside bids: 93,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/332999
+top_naics,541330,Engineering Services,202,0.4,,,Set-aside bids: 50,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/541330
+top_naics,237990,Other Heavy and Civil Engineering Construction,188,0.3,,,Set-aside bids: 48,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/237990
+top_naics,333998,NAICS 333998,186,0.3,,,Set-aside bids: 80,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/333998
+top_naics,334419,NAICS 334419,158,0.3,,,Set-aside bids: 64,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/334419
+top_naics,541611,Administrative Management and General Management Consulting Services,139,0.2,,,Set-aside bids: 31,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/541611
+deadline_distribution,0_7_days,0 to 7 days,16936,37.8,,,Median days to deadline: 9.3,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/government-contracting-statistics
+deadline_distribution,8_14_days,8 to 14 days,11020,24.6,,,Median days to deadline: 9.3,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/government-contracting-statistics
+deadline_distribution,15_30_days,15 to 30 days,7454,16.7,,,Median days to deadline: 9.3,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/government-contracting-statistics
+deadline_distribution,31_60_days,31 to 60 days,5309,11.9,,,Median days to deadline: 9.3,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/government-contracting-statistics
+deadline_distribution,61_90_days,61 to 90 days,597,1.3,,,Median days to deadline: 9.3,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/government-contracting-statistics
+deadline_distribution,90_plus_days,90+ days,3446,7.7,,,Median days to deadline: 9.3,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/government-contracting-statistics
+set_aside_program,small-business,Total Small Business Set-Aside,3850,6.8,872,203156648.71,23% of federal prime dollars,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/small-business
+set_aside_program,8a,SBA 8(a) Business Development,62,0.1,30,48389743.79,5% SDB / 8(a) statutory prime goal,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/8a
+set_aside_program,sdvosb,Service-Disabled Veteran-Owned Small Business (SDVOSB),495,0.9,94,127832643.69,5% of federal prime dollars,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/sdvosb
+set_aside_program,wosb,Women-Owned Small Business (WOSB / EDWOSB),211,0.4,23,470817.52,5% of federal prime dollars,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/wosb
+set_aside_program,hubzone,HUBZone Small Business,254,0.4,7,85202.44,3% of federal prime dollars,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/hubzone
+set_aside_program,veteran-owned,Veteran-Owned Business & State Veteran Preference,360,0.6,1,254350.0,Agency and state preference goals,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/veteran-owned
+set_aside_program,dbe-mbe-wbe,"DBE, MBE, WBE & Disadvantaged Business Preference",806,1.4,0,0.0,State and DOT contract participation goals,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/minority-dbe
+set_aside_program,full-and-open,Full & Open Competition (Unrestricted),51228,90.4,23974,1001690288959.47,Open to all responsible offerors,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/full-and-open

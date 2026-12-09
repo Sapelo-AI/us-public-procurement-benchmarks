@@ -1,0 +1,40 @@
+section,key,label,active_open_bids,share_pct,tracked_awards,award_volume_usd,secondary_metric,generated_at,source_url
+overview,any_set_aside_open_bids,Active US Set-Aside Open Solicitations,5435,9.6,1027,380189406.15,Total US open bids: 56663,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/small-business-govcon-statistics
+set_aside_program,small-business,Total Small Business Set-Aside,3850,6.8,872,203156648.71,23% of federal prime dollars,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/small-business
+set_aside_program,8a,SBA 8(a) Business Development,62,0.1,30,48389743.79,5% SDB / 8(a) statutory prime goal,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/8a
+set_aside_program,sdvosb,Service-Disabled Veteran-Owned Small Business (SDVOSB),495,0.9,94,127832643.69,5% of federal prime dollars,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/sdvosb
+set_aside_program,wosb,Women-Owned Small Business (WOSB / EDWOSB),211,0.4,23,470817.52,5% of federal prime dollars,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/wosb
+set_aside_program,hubzone,HUBZone Small Business,254,0.4,7,85202.44,3% of federal prime dollars,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/hubzone
+set_aside_program,veteran-owned,Veteran-Owned Business & State Veteran Preference,360,0.6,1,254350.0,Agency and state preference goals,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/veteran-owned
+set_aside_program,dbe-mbe-wbe,"DBE, MBE, WBE & Disadvantaged Business Preference",806,1.4,0,0.0,State and DOT contract participation goals,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/minority-dbe
+set_aside_program,full-and-open,Full & Open Competition (Unrestricted),51228,90.4,23974,1001690288959.47,Open to all responsible offerors,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/set-asides/full-and-open
+top_state_set_aside,OH,Ohio,1408,38.4,,,Total open bids: 3669,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/ohio
+top_state_set_aside,VA,Virginia,390,18.6,,,Total open bids: 2092,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/virginia
+top_state_set_aside,PA,Pennsylvania,253,11.5,,,Total open bids: 2202,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/pennsylvania
+top_state_set_aside,TX,Texas,239,7.2,,,Total open bids: 3306,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/texas
+top_state_set_aside,CA,California,227,5.6,,,Total open bids: 4050,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/california
+top_state_set_aside,NY,New York,225,9.0,,,Total open bids: 2489,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/new-york
+top_state_set_aside,MD,Maryland,111,15.9,,,Total open bids: 696,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/maryland
+top_state_set_aside,FL,Florida,109,4.7,,,Total open bids: 2325,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/florida
+top_state_set_aside,LA,Louisiana,105,9.0,,,Total open bids: 1163,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/louisiana
+top_state_set_aside,WI,Wisconsin,94,15.7,,,Total open bids: 598,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/wisconsin
+top_state_set_aside,WA,Washington,88,9.4,,,Total open bids: 937,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/washington
+top_state_set_aside,DC,District of Columbia,68,13.7,,,Total open bids: 496,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/district-of-columbia
+top_state_set_aside,IL,Illinois,57,4.3,,,Total open bids: 1338,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/illinois
+top_state_set_aside,CO,Colorado,51,10.5,,,Total open bids: 486,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/colorado
+top_state_set_aside,WV,West Virginia,47,18.3,,,Total open bids: 257,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/reports/states/west-virginia
+top_naics_set_aside,332996,NAICS 332996,208,58.3,,,Total open bids: 357,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/332996
+top_naics_set_aside,332510,NAICS 332510,168,58.5,,,Total open bids: 287,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/332510
+top_naics_set_aside,236220,Commercial and Institutional Building Construction,153,52.4,,,Total open bids: 292,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/236220
+top_naics_set_aside,339991,NAICS 339991,127,51.2,,,Total open bids: 248,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/339991
+top_naics_set_aside,336413,Other Aircraft Parts and Auxiliary Equipment Manufacturing,121,22.2,,,Total open bids: 546,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/336413
+top_naics_set_aside,332911,NAICS 332911,114,46.7,,,Total open bids: 244,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/332911
+top_naics_set_aside,332999,NAICS 332999,93,45.4,,,Total open bids: 205,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/332999
+top_naics_set_aside,333998,NAICS 333998,80,43.0,,,Total open bids: 186,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/333998
+top_naics_set_aside,332722,NAICS 332722,74,58.7,,,Total open bids: 126,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/332722
+top_naics_set_aside,333613,NAICS 333613,66,47.8,,,Total open bids: 138,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/333613
+top_naics_set_aside,334419,NAICS 334419,64,40.5,,,Total open bids: 158,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/334419
+top_naics_set_aside,238220,"Plumbing, Heating, and Air-Conditioning Contractors",59,62.1,,,Total open bids: 95,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/238220
+top_naics_set_aside,336390,NAICS 336390,55,58.5,,,Total open bids: 94,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/336390
+top_naics_set_aside,541330,Engineering Services,50,24.8,,,Total open bids: 202,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/541330
+top_naics_set_aside,336611,Ship Building and Repairing,49,53.8,,,Total open bids: 91,2026-12-08T21:08:42.347196+00:00,https://bidauthor.com/naics/336611
